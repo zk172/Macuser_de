@@ -1,19 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
+
+body {
+   background-color:#778cbb;
+height:100vh;
+}
 
 .wrapper {
   margin:0 auto;
-  border:2px solid black;
-  text-align:center;
   display:flex;
+  height:100%;
 } 
 
-.mu {
+
+.logo {
+  background-image:url(images/misc/macuserlogo.gif);
+  width:239px;
+  height:90px;
+  display:block;
+/*  margin-left:150px;*/
+/*  margin-bottom:14px;*/
+
+}
+
+.content-white {
+  border-radius:10px;
+  background-color:rgba(255,255,255,0.8);
+  display:flex;
   margin:0 auto;
+  width:80%;
+  height:100%;
+}
+
+.buffer {
+  display:flex;
+  flex-grow:1;
+}
+
+.macuser {
+  display:flex;
+  margin:1em auto;
 } 
+
+.macuser img {
+  margin:0 2px;
+}
+
+@media (max-width:600px) {
+
+  .wrapper {
+    flex-direction:column;
+  }
+  .macuser {
+    flex-direction: column;
+  }
+}
 
 </style>
 
@@ -36,8 +80,14 @@
 <body>
 
 <div class="wrapper">
+   
 
-  <div class="mu">
+   <div style=""><img class="logo" src="images/layout/spacer.gif" alt="Macuser.de Community" width="1" height="1"></div>
+
+    <div class="content-white">
+
+        <div class="buffer"></div>
+        <div class="macuser">
 <a href="javascript:void(0);"><img id="home"  onmouseover="HoverImg('images/layout/home_on.gif',this.id)" onmouseout="HoverImg('images/layout/home_off.gif',this.id)" src="images/layout/home_off.gif" alt="home" /></a>  
 
 <a href="javascript:void(0);"><img id="forum" onmouseover="HoverImg('images/layout/forum_on.gif',this.id)" onmouseout="HoverImg('images/layout/forum_off.gif',this.id)" src="images/layout/forum_off.gif" alt="forum" /></a> 
@@ -50,7 +100,11 @@
 
 <a href="javascript:void(0);"><img id="branch" onmouseover="HoverImg('images/layout/branchen_on.gif',this.id)" onmouseout="HoverImg('images/layout/branchen_on_neu.gif',this.id)" src="images/layout/branchen_on_neu.gif" alt="forum" /></a> 
 
-  </div>
+     </div>
+
+
+   </div>
+
 </div>
 
 <script>
