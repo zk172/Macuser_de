@@ -9,10 +9,13 @@ body {
 height:100vh;
 }
 
-.wrapper {
+.grid-container {
   margin:0 auto;
-  display:flex;
-  height:100%;
+  display:grid;
+/*  height:100%;*/
+  grid-template-columns:1fr;
+
+
 } 
 
 
@@ -21,16 +24,16 @@ height:100vh;
   width:239px;
   height:90px;
   display:block;
-/*  margin-left:150px;*/
+  margin-left:30px;
 /*  margin-bottom:14px;*/
 
 }
 
 .content-white {
-  border-radius:10px;
+/*  border-radius:10px;*/
   background-color:rgba(255,255,255,0.8);
   display:flex;
-  margin:0 auto;
+  margin-left:30px;
   width:80%;
   height:100%;
 }
@@ -42,17 +45,110 @@ height:100vh;
 
 .macuser {
   display:flex;
-  margin:1em auto;
+  margin:0;
+  margin-right:-2px;
 } 
 
 .macuser img {
   margin:0 2px;
 }
 
+.sprite {
+  background-image:url(images/layout/mac_sprite.png);
+  background-repeat:no-repeat;
+  width:410px;
+  height:97px;
+}
+
+.sprite.home {
+   background-position:0 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.home {
+   background-position:0 -49px;
+   width:55px;
+   height:48px;
+}
+
+.sprite.forum {
+   background-position:-56px 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.forum {
+   background-position:-56px -49px;
+   width:55px;
+   height:48px;
+}
+
+.sprite.galerie {
+   background-position:-112px 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.galerie {
+   background-position:-112px -49px;
+   width:55px;
+   height:48px;
+}
+
+.sprite.review {
+   background-position:-168px 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.review {
+   background-position:-168px -49px;
+   width:55px;
+   height:48px;
+}
+
+.sprite.anzeigen {
+   background-position:-224px 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.anzeigen {
+   background-position:-224px -49px;
+   width:55px;
+   height:48px;
+}
+
+.sprite.branch {
+   background-position:-280px 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.branch {
+   background-position:-280px -49px;
+   width:55px;
+   height:48px;
+}
+
+.sprite.literatur {
+   background-position:-336px 0;
+   width:55px;
+   height:48px;
+}
+
+a:hover .sprite.literatur {
+   background-position:-336px -49px;
+   width:55px;
+   height:48px;
+}
+
+
 @media (max-width:600px) {
 
   .wrapper {
-    flex-direction:column;
+/*    flex-direction:column;*/
   }
   .macuser {
     flex-direction: column;
@@ -61,49 +157,43 @@ height:100vh;
 
 </style>
 
-<script>
-
-  function HoverImg(x,imgName){
-  document.getElementById(imgName).src=x; 
-
-  }
-
-  function outImg(x,imgName){
-   document.getElementById(imgName).src=x;
-  }
-
-
-</script>
 
 </head>
 
 <body>
 
-<div class="wrapper">
+
+
+<!-- <div class="card stack">
+    <div style="background-color:dodgerblue;height:200px;">1</div>
+    <div style="background-color:lightgray; height:200px;">2</div>
+    <div class="title">
+        <h2>Lorem ipsum dolor sit amet.</h2>
+    </div>
+</div>
+ -->
+<div class="grid-container">
    
 
-   <div style=""><img class="logo" src="images/layout/spacer.gif" alt="Macuser.de Community" width="1" height="1"></div>
+   <div style="background-color:#fff;"><img class="logo" src="images/layout/spacer.gif" alt="Macuser.de Community" width="1" height="1"></div>
 
     <div class="content-white">
 
         <div class="buffer"></div>
-        <div class="macuser">
-<a href="javascript:void(0);"><img id="home"  onmouseover="HoverImg('images/layout/home_on.gif',this.id)" onmouseout="HoverImg('images/layout/home_off.gif',this.id)" src="images/layout/home_off.gif" alt="home" /></a>  
 
-<a href="javascript:void(0);"><img id="forum" onmouseover="HoverImg('images/layout/forum_on.gif',this.id)" onmouseout="HoverImg('images/layout/forum_off.gif',this.id)" src="images/layout/forum_off.gif" alt="forum" /></a> 
+<div class="macuser">
 
-<a href="javascript:void(0);"><img id="galerie" onmouseover="HoverImg('images/layout/galerie_on.gif',this.id)" onmouseout="HoverImg('images/layout/galerie_off.gif',this.id)" src="images/layout/galerie_off.gif" alt="forum" /></a> 
-
-<a href="javascript:void(0);"><img id="anzeigen" onmouseover="HoverImg('images/layout/anzeigen_on.gif',this.id)" onmouseout="HoverImg('images/layout/anzeigen_off.gif',this.id)" src="images/layout/anzeigen_off.gif" alt="forum" /></a> 
-
-<a href="javascript:void(0);"><img id="review" onmouseover="HoverImg('images/layout/reviews_on.gif',this.id)" onmouseout="HoverImg('images/layout/review_off.gif',this.id)" src="images/layout/review_off.gif" alt="forum" /></a> 
-
-<a href="javascript:void(0);"><img id="branch" onmouseover="HoverImg('images/layout/branchen_on.gif',this.id)" onmouseout="HoverImg('images/layout/branchen_on_neu.gif',this.id)" src="images/layout/branchen_on_neu.gif" alt="forum" /></a> 
-
-     </div>
-
+  <a href="javascript:void(0);"><img class="sprite home" src="images/layout/spacer.gif" height="1" width="1"></a>
+  <a href="javascript:void(0);"><img class="sprite forum" src="images/layout/spacer.gif" height="1" width="1"></a>
+  <a href="javascript:void(0);"><img class="sprite galerie" src="images/layout/spacer.gif" height="1" width="1"></a>
+  <a href="javascript:void(0);"><img class="sprite anzeigen" src="images/layout/spacer.gif" height="1" width="1"></a>
+  <a href="javascript:void(0);"><img class="sprite review" src="images/layout/spacer.gif" height="1" width="1"></a>
+  <a href="javascript:void(0);"><img class="sprite branch" src="images/layout/spacer.gif" height="1" width="1"></a>
+  <a href="javascript:void(0);"><img class="sprite literatur" src="images/layout/spacer.gif" height="1" width="1"></a>
+</div>
 
    </div>
+
 
 </div>
 
