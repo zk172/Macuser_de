@@ -7,17 +7,22 @@
 body {
    background-color:#778cbb;
 height:100vh;
+/*width:100vw;*/
 }
 
 .grid-container {
   margin:0 auto;
   display:grid;
 /*  height:100%;*/
-  grid-template-columns:1fr;
-
+  grid-template-columns:repeat(3,1fr);
 
 } 
 
+.div-logo {
+  background-color:#fff;
+  width:100%;
+  grid-column:1 / span 3;
+}
 
 .logo {
   background-image:url(images/misc/macuserlogo.gif);
@@ -25,28 +30,25 @@ height:100vh;
   height:90px;
   display:block;
   margin-left:30px;
-/*  margin-bottom:14px;*/
-
 }
 
 .content-white {
-/*  border-radius:10px;*/
+  border-radius:0 0 10px 10px;
   background-color:rgba(255,255,255,0.8);
-  display:flex;
-  margin-left:30px;
-  width:80%;
   height:100%;
+  width:100%;
+  grid-column:1 / span 3;
 }
 
-.buffer {
+/*.buffer {
   display:flex;
   flex-grow:1;
-}
+}*/
 
 .macuser {
-  display:flex;
+  justify-self: right;
   margin:0;
-  margin-right:-2px;
+/*  margin-right:-2px;*/
 } 
 
 .macuser img {
@@ -149,11 +151,21 @@ a:hover .sprite.literatur {
 
   .wrapper {
 /*    flex-direction:column;*/
+display:grid;
+/*grid-template-columns:;*/
   }
-  .macuser {
-    flex-direction: column;
-  }
+
+
+.macuser {
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+} 
+
+.macuser img {
+  grid-column:1 / span 1;
+/*  justify-self:right;*/
 }
+
 
 </style>
 
@@ -175,11 +187,11 @@ a:hover .sprite.literatur {
 <div class="grid-container">
    
 
-   <div style="background-color:#fff;"><img class="logo" src="images/layout/spacer.gif" alt="Macuser.de Community" width="1" height="1"></div>
+   <div class="div-logo"><img class="logo" src="images/layout/spacer.gif" alt="Macuser.de Community" width="1" height="1"></div>
 
     <div class="content-white">
 
-        <div class="buffer"></div>
+        <!-- <div class="buffer"></div> -->
 
 <div class="macuser">
 
