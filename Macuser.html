@@ -2,12 +2,17 @@
 <html lang="en">
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="default.css">
 <style>
 
 body {
-   background-color:#778cbb;
+/*   background-color:#778cbb;*/
 height:100vh;
 /*width:100vw;*/
+}
+
+* {
+   box-sizing:content-box;
 }
 
 .grid-container {
@@ -29,7 +34,7 @@ height:100vh;
   width:239px;
   height:90px;
   display:block;
-  margin-left:30px;
+/*  margin-left:30px;*/
 }
 
 .content-white {
@@ -146,6 +151,58 @@ a:hover .sprite.literatur {
    height:48px;
 }
 
+.border-1 {
+   border: 1px solid #999999;
+}
+
+.mb-20 {
+   margin-bottom:20px;
+
+}
+
+.p-5 {
+   padding:5px;
+}
+
+a.link:link {
+   text-decoration: underline;
+   font-weight:bold;
+}
+
+a.link:hover {
+   text-decoration: none;
+}
+
+
+.title-bar {
+   background-color:#ddd;
+   font-weight:bold;
+}
+
+.content-bar {
+   background-color:#fbfbfb;
+}
+
+.comm-navbar {
+   padding:4px 0;
+   display:flex;
+/*   grid-template-columns: auto auto auto auto;*/
+   background-color:#306ace;
+   color:#fff;
+   font-weight:bold;
+      justify-content: space-evenly;
+}
+
+
+.comm-navbar a:link {
+   color:#fff;
+   text-decoration: none;
+}
+
+
+.comm-navbar a:hover {
+   text-decoration: underline;
+}
 
 @media (max-width:600px) {
 
@@ -155,6 +212,9 @@ display:grid;
 /*grid-template-columns:;*/
   }
 
+.comm-navbar {
+   flex-direction:column;
+}
 
 .macuser {
   display:grid;
@@ -193,7 +253,7 @@ display:grid;
 
         <!-- <div class="buffer"></div> -->
 
-<div class="macuser">
+      <div class="macuser">
 
   <a href="javascript:void(0);"><img class="sprite home" src="images/layout/spacer.gif" height="1" width="1"></a>
   <a href="javascript:void(0);"><img class="sprite forum" src="images/layout/spacer.gif" height="1" width="1"></a>
@@ -202,9 +262,38 @@ display:grid;
   <a href="javascript:void(0);"><img class="sprite review" src="images/layout/spacer.gif" height="1" width="1"></a>
   <a href="javascript:void(0);"><img class="sprite branch" src="images/layout/spacer.gif" height="1" width="1"></a>
   <a href="javascript:void(0);"><img class="sprite literatur" src="images/layout/spacer.gif" height="1" width="1"></a>
-</div>
+     </div>
 
-   </div>
+
+     <div class="">
+   <p class="small">Themen:<b>183.181</b> | Beitr&auml;ge:<b>2.033.311</b> | Mitglieder:<b>59.090</b> <br>
+   Wir begr&uuml;&szlig;en unseren neuesten Benutzer, <a class="link" href="javascript:void(0);">michelmichelsen.</a> </p>
+
+     </div>
+
+
+        <div class="comm-navbar mb-20 small">
+                
+            <div><a href="javascript:void(0);">Portal</a> </div>
+            <div><a href="javascript:void(0);">Regeln</a></div>
+            <div><a href="javascript:void(0);">Registrieren</a></div>
+            <div><a href="javascript:void(0);">Hilfe</a></div>
+            <div><a href="javascript:void(0);">Benutzerliste</a></div>
+            <div><a href="javascript:void(0);">Kalender</a></div>
+            <div><a href="javascript:void(0);">Alle Foren als gelesen markieren</a></div>                                    
+        </div>
+
+    <div class="title-bar small border-1 p-5">Willkommen bei MacUser Community! </div>
+      <div class="content-bar border-1 mb-20 p-5">Wenn dies dein erster Besuch hier ist, lies bitte zuerst die <a class="link" href="javascript:void(0);">Hilfe - H&auml;ufig gestellte Fragen</a> durch.
+    </div>
+
+
+    <div class="menubar border-1 mb-20">
+         <span class="medium"><b>Benutzer in der Galerie</b></span>
+     </div>
+     
+
+   <img src="images/layout/mu_folder.svg" height="32" width="32" >
 
 
 </div>
