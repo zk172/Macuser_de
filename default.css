@@ -1,4 +1,4 @@
-/*a:link, a:visited, a:active, a:hover { 
+a:link, a:visited, a:active, a:hover { 
 }
 a:link  { 
   color: #000000;
@@ -12,7 +12,7 @@ a:active {
 a:hover { 
   color: #000000;
   background-color: ;
-}*/
+}
 
 .onbody {
   color: #000000; 
