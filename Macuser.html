@@ -23,6 +23,10 @@ height:100vh;
 
 } 
 
+.mu-container {
+   display:flex;
+}
+
 .div-logo {
   background-color:#fff;
   width:100%;
@@ -155,6 +159,7 @@ a:hover .sprite.literatur {
    background:url(images/layout/mu_folder.svg) no-repeat;
    width:38px;
    height:39px;
+   margin:0 0.3em;
 }
 
 .border-1 {
@@ -266,28 +271,33 @@ display:grid;
 /*grid-template-columns:;*/
   }
 
-.comm-navbar {
-   flex-direction:column;
-}
+   .mu-container {
+      flex-direction:column;
+   }
+   .comm-navbar {
+      flex-direction:column;
+   }
+   
+   .macuser {
+     display:grid;
+     grid-template-columns: repeat(3,1fr);
+   } 
+   
+   .macuser img {
+     grid-column:1 / span 1;
+   /*  justify-self:right;*/
+   }
+   
+   .small {
+      font-size:1rem;
+   }
+   .medium {
+     font-size: 1.2rem;
+   }
+   .large {
+     font-size: 1.4rem;
+   }
 
-.macuser {
-  display:grid;
-  grid-template-columns: repeat(3,1fr);
-} 
-
-.macuser img {
-  grid-column:1 / span 1;
-/*  justify-self:right;*/
-}
-
-.small {
-   font-size:1rem;
-}
-.medium {
-  font-size: 1.2rem;
-}
-.large {
-  font-size: 1.4rem;
 }
 </style>
 
@@ -355,8 +365,13 @@ display:grid;
      </div>
       <div class="content-bar border-1 mb-20" style="height:500px;"> Content </div>
      
-
+         <div class="mu-container">
    <img class="mu-folder" src="images/layout/spacer.gif" height="1" width="1" >
+   <img class="mu-folder" src="images/layout/spacer.gif" height="1" width="1" >
+   <img class="mu-folder" src="images/layout/spacer.gif" height="1" width="1" >
+   <img class="mu-folder" src="images/layout/spacer.gif" height="1" width="1" >
+   <img class="mu-folder" src="images/layout/spacer.gif" height="1" width="1" >
+         </div>
 
          </div>
 
@@ -378,7 +393,7 @@ display:grid;
     <a href="javascript:void(0);">Anzeigenmarkt</a>
   </div>
 
-  <div class="f1">  
+  <div class="f1 mb-20">  
    <a href="javascript:void(0);">Impressum</a>
    <a href="javascript:void(0);">Disclaimer</a>
    <a href="javascript:void(0);">Forum-Regeln</a>
